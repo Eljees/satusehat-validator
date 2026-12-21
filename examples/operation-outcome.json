@@ -1,0 +1,1 @@
+{"issue":[{"code":"invalid","diagnostics":"Reference 'Encounter/12345' could not be resolved (RuleNumber: 10401)","severity":"error"},{"code":"required","diagnostics":"Field 'identifier' is required (RuleNumber: 10303)","severity":"error"}],"resourceType":"OperationOutcome"}
