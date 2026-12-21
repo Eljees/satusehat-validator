@@ -1,0 +1,54 @@
+{
+  "author": "awsas-commit",
+  "bin": {
+    "satusehat-validator": "./bin/cli.js"
+  },
+  "description": "Offline pre-flight checker for SATUSEHAT FHIR R4 payloads, with Indonesian explanations for common rejections. Not an official Kemenkes tool.",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": {
+      "default": "./src/index.js",
+      "types": "./src/index.d.ts"
+    }
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md"
+  ],
+  "keywords": [
+    "satusehat",
+    "fhir",
+    "fhir-r4",
+    "indonesia",
+    "kemenkes",
+    "simrs",
+    "validator",
+    "healthcare"
+  ],
+  "license": "MIT",
+  "name": "satusehat-validator",
+  "scripts": {
+    "demo": "node ./bin/cli.js examples/encounter-invalid.json; node ./bin/cli.js examples/encounter-valid.json; node ./bin/cli.js --explain examples/operation-outcome.json",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "homepage": "https://github.com/awsas-commit/satusehat-validator#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/awsas-commit/satusehat-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/awsas-commit/satusehat-validator/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
